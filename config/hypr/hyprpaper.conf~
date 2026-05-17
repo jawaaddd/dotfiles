@@ -1,0 +1,9 @@
+preload = /home/jawad/Pictures/Wallpapers/RainyCityOverlook.png
+
+wallpaper {
+monitor = DP-1
+path = ~/Pictures/Wallpapers/RainyCityOverlook.png
+fit_mode = cover
+}
+
+splash = false
